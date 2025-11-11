@@ -1,0 +1,7 @@
+CustomerID,Name,City,State,EffectiveDate,UpdatedOn
+1,John,Dallas,TX,01-01-2024,01-11-2025
+2,Alice,Austin,TX,01-01-2024,01-11-2025
+3,Bob,Houston,TX,01-01-2024,01-11-2025
+4,David,Las Vegas,NV,01-01-2024,01-11-2025
+5,Emily,San Antonio,TX,01-01-2024,01-11-2025
+6,Smith,Santa Clara,CA,01-01-2024,01-11-2025
